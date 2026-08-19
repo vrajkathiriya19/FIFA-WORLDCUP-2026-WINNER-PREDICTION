@@ -1,0 +1,278 @@
+{
+  "best_model": "Random Forest",
+  "model_metrics": {
+    "Random Forest": {
+      "accuracy": 0.9,
+      "f1": 0.6667,
+      "roc_auc": 1.0,
+      "cv_f1_mean": 0.2333,
+      "cv_f1_std": 0.2906,
+      "confusion_matrix": [
+        [
+          8,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9,
+      "f1": 0.8,
+      "roc_auc": 0.875,
+      "cv_f1_mean": 0.24,
+      "cv_f1_std": 0.32,
+      "confusion_matrix": [
+        [
+          7,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "Neural Network": {
+      "accuracy": 0.8,
+      "f1": 0.0,
+      "roc_auc": 0.625,
+      "cv_f1_mean": 0.04,
+      "cv_f1_std": 0.08,
+      "confusion_matrix": [
+        [
+          8,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.8,
+      "f1": 0.0,
+      "roc_auc": 1.0,
+      "cv_f1_mean": 0.38,
+      "cv_f1_std": 0.3709,
+      "confusion_matrix": [
+        [
+          8,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.9,
+      "f1": 0.6667,
+      "roc_auc": 1.0,
+      "cv_f1_mean": 0.2133,
+      "cv_f1_std": 0.2746,
+      "confusion_matrix": [
+        [
+          8,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "LightGBM": {
+      "accuracy": 0.8,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "cv_f1_mean": 0.0,
+      "cv_f1_std": 0.0,
+      "confusion_matrix": [
+        [
+          8,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "feature_importance": {
+    "squad_market_value_norm": 10.51,
+    "win_rate_last10": 9.97,
+    "goals_conceded_avg": 9.47,
+    "fifa_rank_norm": 8.57,
+    "goal_diff_avg": 7.36,
+    "attack_defense_ratio": 7.21,
+    "possession_pct": 6.52,
+    "xg_avg": 5.67,
+    "form_score": 5.27,
+    "shots_on_target_pct": 3.39,
+    "h2h_win_rate": 2.93,
+    "world_class_players": 2.9,
+    "xga_avg": 2.51,
+    "clean_sheets_pct": 2.5,
+    "experienced_players": 2.22,
+    "injury_impact": 2.03,
+    "pass_accuracy": 1.79,
+    "set_piece_efficiency": 1.75,
+    "goals_scored_avg": 1.45,
+    "pressing_intensity": 1.42,
+    "world_cup_experience_norm": 1.39,
+    "momentum_score": 1.18,
+    "squad_avg_age": 1.03,
+    "counter_attack_threat": 0.97
+  },
+  "top_predictions": [
+    {
+      "team": "Spain",
+      "tournament_win_pct": 8.57,
+      "form_score": 10.0,
+      "fifa_rank": 1,
+      "squad_market_value_m": 954.0
+    },
+    {
+      "team": "France",
+      "tournament_win_pct": 8.42,
+      "form_score": 8.5,
+      "fifa_rank": 2,
+      "squad_market_value_m": 1578.0
+    },
+    {
+      "team": "Denmark",
+      "tournament_win_pct": 8.35,
+      "form_score": 7.7,
+      "fifa_rank": 19,
+      "squad_market_value_m": 1871.0
+    },
+    {
+      "team": "Netherlands",
+      "tournament_win_pct": 7.68,
+      "form_score": 10.0,
+      "fifa_rank": 7,
+      "squad_market_value_m": 842.0
+    },
+    {
+      "team": "Ukraine",
+      "tournament_win_pct": 7.21,
+      "form_score": 8.6,
+      "fifa_rank": 22,
+      "squad_market_value_m": 1710.0
+    },
+    {
+      "team": "Belgium",
+      "tournament_win_pct": 6.88,
+      "form_score": 10.0,
+      "fifa_rank": 3,
+      "squad_market_value_m": 862.0
+    },
+    {
+      "team": "Germany",
+      "tournament_win_pct": 6.67,
+      "form_score": 9.9,
+      "fifa_rank": 13,
+      "squad_market_value_m": 1227.0
+    },
+    {
+      "team": "Argentina",
+      "tournament_win_pct": 4.59,
+      "form_score": 9.8,
+      "fifa_rank": 1,
+      "squad_market_value_m": 1012.0
+    },
+    {
+      "team": "Croatia",
+      "tournament_win_pct": 4.43,
+      "form_score": 9.2,
+      "fifa_rank": 10,
+      "squad_market_value_m": 765.0
+    },
+    {
+      "team": "Qatar",
+      "tournament_win_pct": 3.84,
+      "form_score": 7.9,
+      "fifa_rank": 37,
+      "squad_market_value_m": 789.0
+    },
+    {
+      "team": "England",
+      "tournament_win_pct": 3.05,
+      "form_score": 9.7,
+      "fifa_rank": 4,
+      "squad_market_value_m": 1495.0
+    },
+    {
+      "team": "Brazil",
+      "tournament_win_pct": 2.57,
+      "form_score": 8.6,
+      "fifa_rank": 5,
+      "squad_market_value_m": 1124.0
+    },
+    {
+      "team": "Senegal",
+      "tournament_win_pct": 2.45,
+      "form_score": 9.2,
+      "fifa_rank": 20,
+      "squad_market_value_m": 723.0
+    },
+    {
+      "team": "USA",
+      "tournament_win_pct": 2.4,
+      "form_score": 9.9,
+      "fifa_rank": 14,
+      "squad_market_value_m": 1060.0
+    },
+    {
+      "team": "Portugal",
+      "tournament_win_pct": 2.4,
+      "form_score": 8.0,
+      "fifa_rank": 6,
+      "squad_market_value_m": 531.0
+    },
+    {
+      "team": "Turkey",
+      "tournament_win_pct": 2.29,
+      "form_score": 7.9,
+      "fifa_rank": 28,
+      "squad_market_value_m": 731.0
+    },
+    {
+      "team": "Italy",
+      "tournament_win_pct": 2.11,
+      "form_score": 7.8,
+      "fifa_rank": 9,
+      "squad_market_value_m": 938.0
+    },
+    {
+      "team": "Japan",
+      "tournament_win_pct": 1.57,
+      "form_score": 8.4,
+      "fifa_rank": 15,
+      "squad_market_value_m": 874.0
+    },
+    {
+      "team": "Mexico",
+      "tournament_win_pct": 1.24,
+      "form_score": 7.2,
+      "fifa_rank": 16,
+      "squad_market_value_m": 1058.0
+    },
+    {
+      "team": "Iran",
+      "tournament_win_pct": 1.17,
+      "form_score": 8.8,
+      "fifa_rank": 24,
+      "squad_market_value_m": 580.0
+    }
+  ],
+  "champion": "Spain",
+  "champion_probability": 8.57,
+  "trained_at": "2026-05-29T10:36:13.891406"
+}
